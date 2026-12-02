@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-01T16:30:04Z",
+  "generated_at": "2026-12-02T16:30:00Z",
   "total_entries": 532,
   "date_range": {
     "start": "2020-05-14",
-    "end": "2026-12-01"
+    "end": "2026-12-02"
   },
   "current_streak": 0,
   "longest_streak": 63,
@@ -9584,6 +9584,10 @@
     },
     {
       "date": "2026-12-01",
+      "avg": null
+    },
+    {
+      "date": "2026-12-02",
       "avg": null
     }
   ],
@@ -21550,6 +21554,11 @@
     },
     {
       "date": "2026-12-01",
+      "rating": null,
+      "word_count": null
+    },
+    {
+      "date": "2026-12-02",
       "rating": null,
       "word_count": null
     }
