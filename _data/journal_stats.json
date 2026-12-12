@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-09T16:30:05Z",
+  "generated_at": "2026-12-12T00:33:33Z",
   "total_entries": 532,
   "date_range": {
     "start": "2020-05-14",
-    "end": "2026-12-09"
+    "end": "2026-12-12"
   },
   "current_streak": 0,
   "longest_streak": 63,
   "consistency": {
-    "last_30": 43.3,
+    "last_30": 36.7,
     "last_90": 31.1,
     "last_365": 25.8
   },
@@ -9616,6 +9616,18 @@
     },
     {
       "date": "2026-12-09",
+      "avg": null
+    },
+    {
+      "date": "2026-12-10",
+      "avg": null
+    },
+    {
+      "date": "2026-12-11",
+      "avg": null
+    },
+    {
+      "date": "2026-12-12",
       "avg": null
     }
   ],
@@ -21622,6 +21634,21 @@
     },
     {
       "date": "2026-12-09",
+      "rating": null,
+      "word_count": null
+    },
+    {
+      "date": "2026-12-10",
+      "rating": null,
+      "word_count": null
+    },
+    {
+      "date": "2026-12-11",
+      "rating": null,
+      "word_count": null
+    },
+    {
+      "date": "2026-12-12",
       "rating": null,
       "word_count": null
     }
