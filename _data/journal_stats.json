@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-14T16:30:05Z",
+  "generated_at": "2026-12-15T16:30:05Z",
   "total_entries": 549,
   "date_range": {
     "start": "2020-05-14",
-    "end": "2026-12-14"
+    "end": "2026-12-15"
   },
-  "current_streak": 1,
+  "current_streak": 0,
   "longest_streak": 63,
   "consistency": {
     "last_30": 43.3,
@@ -9636,6 +9636,10 @@
     },
     {
       "date": "2026-12-14",
+      "avg": null
+    },
+    {
+      "date": "2026-12-15",
       "avg": null
     }
   ],
@@ -21667,6 +21671,11 @@
     },
     {
       "date": "2026-12-14",
+      "rating": null,
+      "word_count": null
+    },
+    {
+      "date": "2026-12-15",
       "rating": null,
       "word_count": null
     }
