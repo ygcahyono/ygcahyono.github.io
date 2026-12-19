@@ -38,5 +38,15 @@
     "href": "https://github.com/ygcahyono/servecoach",
     "summary": "servecoach/summary.json",
     "stale_after_days": 7
+  },
+  {
+    "id": "map-game",
+    "name": "Map game",
+    "group": "Revenue",
+    "icon": "🗺",
+    "description": "Daily web game in progress — last code change and commit activity.",
+    "href": "map-game/",
+    "summary": "map-game/summary.json",
+    "stale_after_days": 7
   }
 ]

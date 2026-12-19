@@ -27,10 +27,13 @@ Read `docs/dashboard.md` §0 before touching anything under `dashboard/`.
 | servecoach | external → private GitHub repo | `../servecoach` git activity via `scripts/build_folder_activity.py` → `dashboard/servecoach/summary.json` | same launchd job |
 | nanoclaw | `dashboard/nanoclaw/` (hand-written feature cheat sheet) | `../nanoclaw` git activity via `scripts/build_folder_activity.py` → `dashboard/nanoclaw/summary.json` | same launchd job |
 | zomato-ai | external → private GitHub repo | `../zomato AI` git activity via `scripts/build_folder_activity.py` → `dashboard/zomato-ai/summary.json` | same launchd job |
+| map-game | `dashboard/map-game/` (hand-written, codename only) | private local folder named in `~/.config/ygtc/map-game-dir` (kept out of this public repo) via `scripts/build_folder_activity.py` → `dashboard/map-game/summary.json` | same launchd job |
 
 To add another code-folder tile: add a `build_folder_activity.py <id> <path>`
 line and the `dashboard/<id>` path in **both** `scripts/install-launchd.sh`
 (runner template) and `scripts/refresh-and-push.sh`.
+
+map-game is a codename on purpose: never put the real product name, its domain, repo URL or folder path anywhere in this repo.
 
 Journal gotchas: Only `YYYY-MM-DD.md` files count; ratings exist only
 from 2026-03 on (older entries show as "no rating" in the heatmap);

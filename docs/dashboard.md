@@ -80,8 +80,10 @@ block the other tiles; the tile just goes stale.
 Current projects: `journal` (generated sub-page), `nanoclaw` (hand-written
 "what Clio can do" sub-page — update `dashboard/nanoclaw/index.html` by hand
 when features change; commands only, no numbers/JIDs/paths) and `servecoach`
-and `zomato-ai` (links to their private GitHub repos). Code tiles go stale
-after 7 days.
+and `zomato-ai` (links to their private GitHub repos), and `map-game`
+(Revenue; a codename on purpose, with a plain sub-page and no link — its
+folder path is read at refresh time from `~/.config/ygtc/map-game-dir`, a
+local file outside this public repo). Code tiles go stale after 7 days.
 
 Preview locally with `python3 -m http.server` from the repo root, then open
 `http://localhost:8000/dashboard/` (the hub uses `fetch`, so `file://`
