@@ -15,7 +15,7 @@ main{max-width:960px;margin:0 auto}
 h1{margin:0 0 .25rem}
 .sub{color:var(--muted);font-size:.9rem;margin:0 0 1.5rem}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(260px,100%),1fr));gap:1rem}
-.tile{display:flex;flex-direction:column;gap:.5rem;padding:1rem 1.1rem;border:1px solid var(--border);border-radius:12px;background:var(--card);color:inherit;text-decoration:none;transition:border-color .15s,transform .15s}
+.tile{min-height:var(--tile-h,0);display:flex;flex-direction:column;gap:.5rem;padding:1rem 1.1rem;border:1px solid var(--border);border-radius:12px;background:var(--card);color:inherit;text-decoration:none;transition:border-color .15s,transform .15s}
 .tile:hover,.tile:focus-visible{border-color:var(--muted);transform:translateY(-1px)}
 .head{display:flex;align-items:center;justify-content:space-between;gap:.5rem}
 .name{font-weight:600;font-size:1.05rem}
@@ -74,6 +74,13 @@ h1{margin:0 0 .25rem}
   }
   function getJSON(url){return fetch(url,{cache:"no-cache"}).then(function(r){if(!r.ok)throw new Error(r.status);return r.json()})}
   var root=document.getElementById("groups");
+  // Groups are separate grids, so CSS alone can't match heights across them: size every tile to the tallest.
+  function evenHeights(){
+    root.style.removeProperty("--tile-h");
+    var h=0;root.querySelectorAll(".tile").forEach(function(t){h=Math.max(h,t.getBoundingClientRect().height)});
+    if(h)root.style.setProperty("--tile-h",Math.ceil(h)+"px");
+  }
+  window.addEventListener("resize",evenHeights);
   getJSON("projects.json").then(function(projects){
     return Promise.all(projects.map(function(p){
       return p.summary?getJSON(p.summary).catch(function(){return null}):Promise.resolve(null);
@@ -90,6 +97,7 @@ h1{margin:0 0 .25rem}
         }
         grids[g].appendChild(tile(p,summaries[i]));
       });
+      evenHeights();
     });
   }).catch(function(e){root.innerHTML="";root.appendChild(el("p","empty","Couldn't load projects.json ("+e.message+")."))});
 })();
